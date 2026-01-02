@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="MOVIE.CORE/SLYMOVIE.CORE.csproj" />
+  <Project Path="SLYMOVIE.APPLICATION/SLYMOVIE.APPLICATION.csproj" />
+  <Project Path="SLYMOVIE.INFRASTRACTURE/SLYMOVIE.INFRASTRACTURE.csproj" />
+  <Project Path="SLYMOVIE/SLYMOVIE.csproj" />
+</Solution>

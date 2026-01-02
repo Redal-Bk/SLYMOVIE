@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="DTOs\MovieTag\" />
+    <Folder Include="DTOs\UserSubscribe\" />
+    <Folder Include="DTOs\Tag\" />
+    <Folder Include="DTOs\Subscribe\" />
+    <Folder Include="Interfaces\Genere\" />
+    <Folder Include="Interfaces\Main\" />
+    <Folder Include="Interfaces\Tags\" />
+    <Folder Include="Interfaces\User\" />
+  </ItemGroup>
+
+</Project>

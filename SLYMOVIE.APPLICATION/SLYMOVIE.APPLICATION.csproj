@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.1">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.15.0" />
+    <PackageReference Include="Microsoft.OpenApi" Version="2.3.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Moive\" />
+    <Folder Include="MovieTag\" />
+    <Folder Include="Subscribe\" />
+    <Folder Include="Tag\" />
+    <Folder Include="UserSubscribe\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MOVIE.CORE\SLYMOVIE.CORE.csproj" />
+    <ProjectReference Include="..\SLYMOVIE.INFRASTRACTURE\SLYMOVIE.INFRASTRACTURE.csproj" />
+  </ItemGroup>
+
+</Project>

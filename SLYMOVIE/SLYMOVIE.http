@@ -1,0 +1,6 @@
+@SLYMOVIE_HostAddress = http://localhost:5243
+
+GET {{SLYMOVIE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
